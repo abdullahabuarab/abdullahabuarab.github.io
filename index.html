@@ -168,8 +168,87 @@
     <section class="section wrap" id="projects" aria-labelledby="projects-h">
       <div class="section-head">
         <h2 id="projects-h">Projects</h2>
-        <p>BIM modelling and structural documentation.</p>
+        <p>Structural design, BIM modelling and structural documentation.</p>
       </div>
+
+      <article class="case">
+        <div class="case-meta">
+          <p class="status status-pro">Professional project</p>
+          <h3>Mixed-use building with transfer beams</h3>
+          <p class="case-tagline">Shops at street level with four duplex villas and a rooftop apartment above: 2,799 m² of reinforced concrete, designed in ETABS and SAFE.</p>
+          <ul class="tags" aria-label="Tools">
+            <li>ETABS</li><li>SAFE</li><li>AutoCAD</li><li>SBC 301 / 304</li><li>Transfer beams</li>
+          </ul>
+        </div>
+        <div class="case-body">
+          <div class="case-row">
+            <h4>The brief</h4>
+            <p>A building on a 1,275 m² plot: three shops on the ground floor, four duplex villas on the two floors above, and a separate apartment in the rooftop annex. Eight units in all, with 2,799 m² of built area.</p>
+          </div>
+          <div class="case-row">
+            <h4>What I did</h4>
+            <p>The shops needed open floor space, so several upper-floor columns could not continue down to the foundation. I planted them on transfer beams at first-floor level, carrying up to about 1,400 kN each; the critical beam is 80 × 100 cm over a 7.15 m span, designed for 1,467 kN·m and 1,135 kN of shear. I modelled the full frame in ETABS, designed the columns, and checked storey drift: the peak was 0.0019 under seismic load, against an allowable 0.0071. Foundations were designed in SAFE as isolated footings, combined footings and a mat under the central core, with service soil pressure kept to about 150 kN/m².</p>
+          </div>
+          <div class="case-row">
+            <h4>Output</h4>
+            <p>The structural drawing set and a calculation note covering the frame, the transfer beams and the foundations.</p>
+          </div>
+        </div>
+        <div class="tour tour-sheets" aria-label="Views from the structural design">
+          <div class="tour-frame">
+            <div class="tour-chrome">
+              <span class="tour-url"><span class="tour-path">Rendering, front elevation</span></span>
+              <button type="button" class="tour-play" aria-label="Pause tour">Pause</button>
+            </div>
+            <div class="tour-screen">
+              <img src="images/str-01-facade.jpg" alt="Rendering of the front elevation: three arched shopfronts with two residential floors above" class="is-active">
+              <img src="images/str-02-etabs-model.jpg" alt="ETABS 3D model of the concrete frame" loading="lazy">
+              <img src="images/str-03-transfer-beam.jpg" alt="ETABS moment diagram and shear, moment and deflection for transfer beam B142" loading="lazy">
+              <img src="images/str-04-planted-columns.jpg" alt="ETABS axial force diagram of columns planted on a transfer beam" loading="lazy">
+              <img src="images/str-05-column-design.jpg" alt="ETABS column longitudinal reinforcement to ACI 318-14" loading="lazy">
+              <img src="images/str-06-soil-pressure.jpg" alt="SAFE soil pressure contours under service loads" loading="lazy">
+              <img src="images/str-07-foundation-moments.jpg" alt="SAFE moment contours in the footings and mat" loading="lazy">
+            </div>
+          </div>
+          <ol class="tour-steps">
+            <li><button type="button" class="tour-step is-active" data-path="Rendering, front elevation" aria-pressed="true">
+              <span class="tour-step-title">The building</span>
+              <span class="tour-step-text">Three shops behind arched openings at street level, with the duplex villas and rooftop apartment above.</span>
+              <span class="tour-bar" aria-hidden="true"></span>
+            </button></li>
+            <li><button type="button" class="tour-step" data-path="ETABS, 3D model" aria-pressed="false">
+              <span class="tour-step-title">Frame model</span>
+              <span class="tour-step-text">The full reinforced-concrete frame in ETABS, from ground beams to the roof, with the transfer level carrying the residential floors.</span>
+              <span class="tour-bar" aria-hidden="true"></span>
+            </button></li>
+            <li><button type="button" class="tour-step" data-path="ETABS, transfer beam B142" aria-pressed="false">
+              <span class="tour-step-title">Transfer beams</span>
+              <span class="tour-step-text">An 80 × 100 cm beam over 7.15 m picks up the planted columns: 1,467 kN·m of moment and 1,135 kN of shear at ultimate load.</span>
+              <span class="tour-bar" aria-hidden="true"></span>
+            </button></li>
+            <li><button type="button" class="tour-step" data-path="ETABS, planted column axial force" aria-pressed="false">
+              <span class="tour-step-title">Planted columns</span>
+              <span class="tour-step-text">Columns from the floors above land on the transfer beam with up to about 1,400 kN each, leaving the shop floor clear below.</span>
+              <span class="tour-bar" aria-hidden="true"></span>
+            </button></li>
+            <li><button type="button" class="tour-step" data-path="ETABS, column design (ACI 318-14)" aria-pressed="false">
+              <span class="tour-step-title">Column design</span>
+              <span class="tour-step-text">Longitudinal reinforcement for every column, storey by storey, around the central core.</span>
+              <span class="tour-bar" aria-hidden="true"></span>
+            </button></li>
+            <li><button type="button" class="tour-step" data-path="SAFE, soil pressure" aria-pressed="false">
+              <span class="tour-step-title">Soil pressure</span>
+              <span class="tour-step-text">Isolated footings, combined footings and the mat under the core, checked for bearing under service loads.</span>
+              <span class="tour-bar" aria-hidden="true"></span>
+            </button></li>
+            <li><button type="button" class="tour-step" data-path="SAFE, foundation moments" aria-pressed="false">
+              <span class="tour-step-title">Foundation moments</span>
+              <span class="tour-step-text">Moment contours across the footings and mat, used to size the bottom and top reinforcement.</span>
+              <span class="tour-bar" aria-hidden="true"></span>
+            </button></li>
+          </ol>
+        </div>
+      </article>
 
       <article class="case">
         <div class="case-meta">
@@ -404,6 +483,8 @@
         <div class="cred-certs">
           <h3>Certificates</h3>
           <ul class="plain-list cert-list">
+            <li><a href="files/revit-structure-essential-certificate.pdf">Revit Structure Essential</a> <span class="muted">Kayan Academy, Autodesk Authorized Training Center, 2026</span>
+              <p class="cert-summary">An Autodesk-certified course in structural modelling and documentation with Revit 2027, 17 to 24 hours of instructor-led training.</p></li>
             <li><a href="https://coursera.org/verify/6ULA9B9XSX2Q">Precast Elements</a> <span class="muted">L&amp;T EduTech, 2026</span>
               <p class="cert-summary">Precast concrete construction: the main element types, how they are produced, transported and erected, and how their connections are designed.</p></li>
             <li><a href="https://coursera.org/verify/1I3AEGGBLJVY">Fundamentals of Building AI Agents</a> <span class="muted">IBM, 2026</span>
